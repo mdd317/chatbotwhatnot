@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ChatBotWhatNot", "ChatBotWhatNot\ChatBotWhatNot.pyproj", "{48B12EAE-48FD-4F4B-A3A2-DA8C678BE73F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48B12EAE-48FD-4F4B-A3A2-DA8C678BE73F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48B12EAE-48FD-4F4B-A3A2-DA8C678BE73F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E0F2189-78BB-4884-8F3D-08551EFE814F}
+	EndGlobalSection
+EndGlobal
